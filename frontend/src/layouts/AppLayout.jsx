@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet } from "react-router-dom";
-import { LayoutDashboard, Ticket, Menu, X, Moon, Sun, Headset, ChevronDown, KeyRound, LogOut, Settings2, Users } from "lucide-react";
+import { LayoutDashboard, Ticket, Menu, X, Moon, Sun, ChevronDown, KeyRound, LogOut, Settings2, Users, BriefcaseBusiness } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { useTema } from "@/lib/tema";
 import { PERFIS, ROTULO_PERFIL } from "@/lib/perfis";
@@ -86,7 +86,7 @@ function Marca() {
   return (
     <div className="flex items-center gap-2.5 px-2">
       <span className="flex size-9 items-center justify-center rounded-lg bg-primaria text-primaria-contraste">
-        <Headset className="size-5" aria-hidden />
+        <BriefcaseBusiness className="size-5" aria-hidden />
       </span>
       <div className="leading-tight">
         <p className="font-semibold">Univale</p>
