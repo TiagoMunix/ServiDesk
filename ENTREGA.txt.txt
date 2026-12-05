@@ -1,0 +1,10 @@
+ALUNO: Tiago Muniz Santana
+PROJETO: ServiDesk - Sistema de Controle de Ordens de Serviço
+
+URL da aplicação:
+servi-desk-ebon.vercel.app/
+
+Repositório:
+https://github.com/TiagoMunix/ServiDesk
+
+Vídeo:
